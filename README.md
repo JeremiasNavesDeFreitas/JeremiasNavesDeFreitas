@@ -39,7 +39,7 @@ Bachelor's in Computer Science @ **IFTM** (Federal Institute, Campus Ituiutaba),
 ## 💼 Experience
 
 **Localiza&Co** — Systems Developer & Analyst
-Contributed to system reliability improvements that supported used-vehicle sales growth (2024–2025). Acted as technical reference and project lead within the team.
+Contributed to system reliability improvements that supported used-vehicle sales growth (2024–today). Acted as technical reference and project lead within the team.
 
 ---
 
