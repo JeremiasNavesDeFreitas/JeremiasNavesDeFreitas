@@ -140,6 +140,4 @@ Contributed to system reliability improvements that supported used-vehicle sales
 
 *"Clean code, thoughtful design, memorable experiences."*
 
-![Profile Views](https://komarev.com/ghpvc/?username=JeremiasNavesDeFreitas&color=blueviolet&style=for-the-badge&label=Visitors)
-
 </div>
